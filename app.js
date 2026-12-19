@@ -273,7 +273,6 @@ function homeScreen() {
     '<p class="hero-sub">ドリル ' + s.drillsDone + "/" + TOTAL_DRILLS + " 問 ・ プロジェクト " +
     s.stepsDone + "/" + TOTAL_STEPS + " ステップ</p></div></div>" + continueHtml + "</section>" +
 
-    sourceCard() +
 
     '<section class="section" aria-labelledby="home-drills"><div class="section-head">' +
     '<h2 id="home-drills">言語ドリル</h2>' +
